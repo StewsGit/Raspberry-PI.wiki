@@ -1,1 +1,5 @@
-Welcome to the Raspberry-PI wiki!
+# Welcome to the Raspberry-PI wiki!
+
+Here you can find different articles about the files posted in this repository.
+
+* displaydetect.sh - [https://github.com/StewsGit/Raspberry-PI.wiki.git](https://github.com/StewsGit/Raspberry-PI.wiki.git)
