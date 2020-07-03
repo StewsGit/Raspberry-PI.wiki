@@ -1,6 +1,6 @@
 # Auto Switch HDMI/Analog output RPi4
 
-This script is edited from: https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-Display-Auto-Switching
+This script is edited from: [https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-Display-Auto-Switching](https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-Display-Auto-Switching)
 
 It automatically changes /boot/config.txt to change your output between HDMI and Composite out.
 
