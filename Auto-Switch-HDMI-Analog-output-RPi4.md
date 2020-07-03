@@ -1,5 +1,3 @@
-# Auto Switch HDMI/Analog output RPi 4
-
 This script is edited from: [https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-Display-Auto-Switching](https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-Display-Auto-Switching)
 
 It automatically changes /boot/config.txt to change your output between HDMI and Composite out.
@@ -24,7 +22,7 @@ Place this script in /etc/init.d and set it as executable: chmod +x /bin/display
 # present otherwise it switches to # Composite.                          #
 #									 #
 # Place this script in /etc/init.d and let it run on boot. make sure     #
-# your /boot/config.txt # has a line that starts with 			 #
+# your /boot/config.txt has a line that starts with 			 #
 # "enable_tvout=1"(no whitespace)					 #
 ##########################################################################
 
