@@ -1,4 +1,4 @@
-# Auto Switch HDMI/Analog output RPi4
+# Auto Switch HDMI/Analog output RPi 4
 
 This script is edited from: [https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-Display-Auto-Switching](https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-Display-Auto-Switching)
 
