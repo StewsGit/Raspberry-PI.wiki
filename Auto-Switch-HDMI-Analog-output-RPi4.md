@@ -3,7 +3,7 @@
 This script is edited from: https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-Display-Auto-Switching
 
 It automatically changes /boot/config.txt to change your output between HDMI and Composite out.
-
+`
 #!/bin/bash
 ### BEGIN INIT INFO
 # Provides: DisplayDetect
@@ -67,3 +67,4 @@ then
 	reboot
 	fi
 fi
+`
