@@ -1,6 +1,6 @@
 I created this script to automate the transfering of files from USB to the respectful Kodi directories. Put this file in /usr/local/bin and make it executable with 'sudo chmod -x UsbToKodi.sh'.
 
-'''
+´´´
 #!/bin/bash
 
 MUSIC="/home/pi/RetroPie/music"
@@ -44,4 +44,4 @@ fi
 
 echo "Operation completed"
 
-'''
+´´´
